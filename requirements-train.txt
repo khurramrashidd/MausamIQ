@@ -1,0 +1,5 @@
+# Only what the weekly retrain (scripts/train.py) needs.
+httpx>=0.27
+pandas>=2.1
+numpy>=1.26
+xgboost-cpu>=3.0,<4

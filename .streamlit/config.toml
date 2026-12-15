@@ -1,0 +1,17 @@
+# MausamIQ by Ibtidaa Tech - same brand theme as other Ibtidaa Tech Streamlit apps
+[theme]
+base = "light"
+primaryColor = "#0F4784"
+backgroundColor = "#F6F8FC"
+secondaryBackgroundColor = "#EAF0F8"
+textColor = "#14231F"
+
+[server]
+maxUploadSize = 5
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
