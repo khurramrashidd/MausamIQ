@@ -1,0 +1,1268 @@
+{
+  "app_version": "1.0.0",
+  "trained_at": "2026-12-15T12:07+00:00",
+  "features": [
+    "h",
+    "cams_pm25",
+    "cams_pm10",
+    "cams_no2",
+    "cams_o3",
+    "cams_co",
+    "cams_dust",
+    "cams_aod",
+    "cams_now",
+    "cams_mean24_ahead",
+    "temp",
+    "rh",
+    "dew",
+    "rain",
+    "cloud",
+    "wind",
+    "pressure",
+    "sun",
+    "wind_u",
+    "wind_v",
+    "rain_6h",
+    "wind_6h",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos",
+    "dow",
+    "obs_now",
+    "obs_mean24",
+    "obs_lag24",
+    "obs_trend6",
+    "obs_same_hour_yday",
+    "bias_now",
+    "bias_mean24",
+    "ratio_mean24"
+  ],
+  "target": "station PM2.5 (\u00b5g/m\u00b3)",
+  "horizons": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    12,
+    18,
+    24,
+    30,
+    36,
+    48,
+    60,
+    72
+  ],
+  "trees": 196,
+  "data": {
+    "start": "2025-06-17",
+    "end": "2026-12-09",
+    "samples": {
+      "train": 1478400,
+      "validation": 59590,
+      "test": 139967
+    },
+    "cities": [
+      {
+        "key": "delhi",
+        "name": "Delhi",
+        "station_hours": 11930,
+        "stations": [
+          "Mandir Marg, New Delhi - DPCC",
+          "Major Dhyan Chand National Stadium, Delhi - DPCC"
+        ]
+      },
+      {
+        "key": "mumbai",
+        "name": "Mumbai",
+        "station_hours": 12039,
+        "stations": [
+          "Mumbai",
+          "Kurla, Mumbai - MPCB",
+          "Bandra Kurla Complex, Mumbai - MPCB"
+        ]
+      },
+      {
+        "key": "navi_mumbai",
+        "name": "Navi Mumbai",
+        "station_hours": 11948,
+        "stations": [
+          "Kopripada-Vashi, Navi Mumbai - MPCB",
+          "Sector-2E Kalamboli, Navi Mumbai - MPCB"
+        ]
+      },
+      {
+        "key": "kolkata",
+        "name": "Kolkata",
+        "station_hours": 12032,
+        "stations": [
+          "Fort William, Kolkata - WBPCB",
+          "Victoria, Kolkata - WBPCB",
+          "Ballygunge, Kolkata - WBPCB"
+        ]
+      },
+      {
+        "key": "chennai",
+        "name": "Chennai",
+        "station_hours": 12191,
+        "stations": [
+          "Chennai",
+          "Royapuram, Chennai - TNPCB",
+          "Kodungaiyur, Chennai - TNPCB"
+        ]
+      },
+      {
+        "key": "bengaluru",
+        "name": "Bengaluru",
+        "station_hours": 11983,
+        "stations": [
+          "Hombegowda Nagar, Bengaluru - KSPCB",
+          "Jayanagar 5th Block, Bengaluru - KSPCB",
+          "Bapuji Nagar, Bengaluru - KSPCB"
+        ]
+      },
+      {
+        "key": "hyderabad",
+        "name": "Hyderabad",
+        "station_hours": 12039,
+        "stations": [
+          "New Malakpet, Hyderabad - TSPCB",
+          "Somajiguda, Hyderabad - TSPCB",
+          "Zoo Park, Hyderabad - TSPCB"
+        ]
+      },
+      {
+        "key": "ahmedabad",
+        "name": "Ahmedabad",
+        "station_hours": 11929,
+        "stations": [
+          "Raikhad, Ahmedabad - IITM",
+          "Gyaspur, Ahmedabad - IITM"
+        ]
+      },
+      {
+        "key": "surat",
+        "name": "Surat",
+        "station_hours": 11254,
+        "stations": [
+          "Science Center, Surat - SMC",
+          "Katargam, Surat - Nexteng Enviro"
+        ]
+      },
+      {
+        "key": "pune",
+        "name": "Pune",
+        "station_hours": 12021,
+        "stations": [
+          "Revenue Colony-Shivajinagar, Pune - IITM",
+          "Savitribai Phule Pune University, Pune - MPCB",
+          "Panchawati_Pashan, Pune - IITM"
+        ]
+      },
+      {
+        "key": "nagpur",
+        "name": "Nagpur",
+        "station_hours": 12067,
+        "stations": [
+          "Mahal, Nagpur - MPCB",
+          "Opp GPO Civil Lines, Nagpur - MPCB",
+          "Ram Nagar, Nagpur - MPCB"
+        ]
+      },
+      {
+        "key": "jaipur",
+        "name": "Jaipur",
+        "station_hours": 12031,
+        "stations": [
+          "Police Commissionerate, Jaipur - RSPCB",
+          "Adarsh Nagar, Jaipur - RSPCB",
+          "Sector-2 Murlipura, Jaipur - RSPCB"
+        ]
+      },
+      {
+        "key": "lucknow",
+        "name": "Lucknow",
+        "station_hours": 12036,
+        "stations": [
+          "Lalbagh, Lucknow - CPCB",
+          "Central School, Lucknow - CPCB",
+          "Talkatora District Industries Center, Lucknow - CPCB"
+        ]
+      },
+      {
+        "key": "kanpur",
+        "name": "Kanpur",
+        "station_hours": 12023,
+        "stations": [
+          "Nehru Nagar, Kanpur - UPPCB",
+          "FTI Kidwai Nagar, Kanpur - UPPCB",
+          "NSI Kalyanpur, Kanpur - UPPCB"
+        ]
+      },
+      {
+        "key": "agra",
+        "name": "Agra",
+        "station_hours": 12041,
+        "stations": [
+          "Sanjay Palace, Agra - UPPCB",
+          "Dharmapuri, Agra - UPPCB",
+          "Sector-3B Avas Vikas Colony, Agra - UPPCB"
+        ]
+      },
+      {
+        "key": "varanasi",
+        "name": "Varanasi",
+        "station_hours": 12034,
+        "stations": [
+          "Maldahiya, Varanasi - UPPCB",
+          "Bhelupur, Varanasi - UPPCB",
+          "IESD Banaras Hindu University, Varanasi - UPPCB"
+        ]
+      },
+      {
+        "key": "noida",
+        "name": "Noida",
+        "station_hours": 12032,
+        "stations": [
+          "Sector-116, Noida - UPPCB",
+          "Knowledge Park - V, Greater Noida - UPPCB",
+          "Sector - 125, Noida, UP - UPPCB"
+        ]
+      },
+      {
+        "key": "ghaziabad",
+        "name": "Ghaziabad",
+        "station_hours": 11988,
+        "stations": [
+          "Sanjay Nagar, Ghaziabad - UPPCB",
+          "Indirapuram, Ghaziabad - UPPCB"
+        ]
+      },
+      {
+        "key": "gurugram",
+        "name": "Gurugram",
+        "station_hours": 9437,
+        "stations": [
+          "Sector-51, Gurugram - HSPCB",
+          "Teri Gram, Gurugram - HSPCB"
+        ]
+      },
+      {
+        "key": "chandigarh",
+        "name": "Chandigarh",
+        "station_hours": 11713,
+        "stations": [
+          "Sector 22, Chandigarh - CPCC",
+          "Sector-53, Chandigarh - CPCC"
+        ]
+      },
+      {
+        "key": "ludhiana",
+        "name": "Ludhiana",
+        "station_hours": 11046,
+        "stations": [
+          "Punjab Agricultural University, Ludhiana - PPCB"
+        ]
+      },
+      {
+        "key": "amritsar",
+        "name": "Amritsar",
+        "station_hours": 11524,
+        "stations": [
+          "Golden Temple, Amritsar - PPCB"
+        ]
+      },
+      {
+        "key": "dehradun",
+        "name": "Dehradun",
+        "station_hours": 11102,
+        "stations": [
+          "Doon University, Dehradun - UKPCB"
+        ]
+      },
+      {
+        "key": "srinagar",
+        "name": "Srinagar",
+        "station_hours": 9508,
+        "stations": [
+          "Bemina, Srinagar",
+          "Bemina, Srinagar"
+        ]
+      },
+      {
+        "key": "patna",
+        "name": "Patna",
+        "station_hours": 11814,
+        "stations": [
+          "IGSC Planetarium Complex, Patna - BSPCB",
+          "Muradpur, Patna - BSPCB"
+        ]
+      },
+      {
+        "key": "bhopal",
+        "name": "Bhopal",
+        "station_hours": 12046,
+        "stations": [
+          "T T Nagar, Bhopal - MPPCB",
+          "Idgah Hills, Bhopal - MPPCB",
+          "Paryavaran Parisar, Bhopal - MPPCB"
+        ]
+      },
+      {
+        "key": "indore",
+        "name": "Indore",
+        "station_hours": 11865,
+        "stations": [
+          "Residency Area, Indore - IMC",
+          "Regional Park, Indore - MPPCB",
+          "Airport Area, Indore - IMC"
+        ]
+      },
+      {
+        "key": "raipur",
+        "name": "Raipur",
+        "station_hours": 11876,
+        "stations": [
+          "Krishak Nagar, Raipur - CECB",
+          "Siltara Phase-II, Raipur - CECB"
+        ]
+      },
+      {
+        "key": "bhubaneswar",
+        "name": "Bhubaneswar",
+        "station_hours": 12005,
+        "stations": [
+          "Patia, Bhubaneswar - OSPCB",
+          "Lingraj Mandir, Bhubaneswar - OSPCB",
+          "CDA Area, Cuttack - OSPCB"
+        ]
+      },
+      {
+        "key": "guwahati",
+        "name": "Guwahati",
+        "station_hours": 11986,
+        "stations": [
+          "Pan Bazaar, Guwahati - APCB",
+          "Railway Colony, Guwahati - APCB",
+          "IITG, Guwahati - PCBA"
+        ]
+      },
+      {
+        "key": "visakhapatnam",
+        "name": "Visakhapatnam",
+        "station_hours": 11251,
+        "stations": [
+          "GVM Corporation, Visakhapatnam - APPCB"
+        ]
+      },
+      {
+        "key": "kochi",
+        "name": "Kochi",
+        "station_hours": 8032,
+        "stations": [
+          "Udyogamandal, Eloor - Kerala PCB",
+          "Ambalamugal "
+        ]
+      },
+      {
+        "key": "thiruvananthapuram",
+        "name": "Thiruvananthapuram",
+        "station_hours": 10571,
+        "stations": [
+          "Kariavattom, Thiruvananthapuram - Kerala PCB"
+        ]
+      },
+      {
+        "key": "coimbatore",
+        "name": "Coimbatore",
+        "station_hours": 9241,
+        "stations": [
+          "SIDCO Kurichi, Coimbatore - TNPCB"
+        ]
+      }
+    ],
+    "test_days": 45,
+    "station_features_hidden_share": 0.15
+  },
+  "metrics": {
+    "overall": {
+      "model": {
+        "n": 129455,
+        "mae": 19.58,
+        "rmse": 40.97,
+        "bias": -4.29,
+        "r2": 0.635,
+        "band_acc": 0.588
+      },
+      "cams": {
+        "n": 129455,
+        "mae": 37.31,
+        "rmse": 68.81,
+        "bias": -4.89,
+        "r2": -0.031,
+        "band_acc": 0.405
+      },
+      "persistence": {
+        "n": 129455,
+        "mae": 27.27,
+        "rmse": 55.38,
+        "bias": -0.43,
+        "r2": 0.332,
+        "band_acc": 0.514
+      },
+      "cams_bias": {
+        "n": 129455,
+        "mae": 29.18,
+        "rmse": 51.13,
+        "bias": 1.05,
+        "r2": 0.431,
+        "band_acc": 0.456
+      }
+    },
+    "by_horizon": {
+      "1-6 h": {
+        "model": {
+          "n": 41872,
+          "mae": 15.34,
+          "rmse": 34.67,
+          "bias": -2.62,
+          "r2": 0.73,
+          "band_acc": 0.662
+        },
+        "cams": {
+          "n": 41872,
+          "mae": 36.64,
+          "rmse": 67.37,
+          "bias": -4.83,
+          "r2": -0.02,
+          "band_acc": 0.406
+        },
+        "persistence": {
+          "n": 41872,
+          "mae": 17.35,
+          "rmse": 38.11,
+          "bias": -0.28,
+          "r2": 0.674,
+          "band_acc": 0.652
+        }
+      },
+      "7-24 h": {
+        "model": {
+          "n": 39963,
+          "mae": 19.49,
+          "rmse": 40.81,
+          "bias": -4.05,
+          "r2": 0.637,
+          "band_acc": 0.583
+        },
+        "cams": {
+          "n": 39963,
+          "mae": 37.19,
+          "rmse": 68.8,
+          "bias": -5.02,
+          "r2": -0.03,
+          "band_acc": 0.407
+        },
+        "persistence": {
+          "n": 39963,
+          "mae": 29.3,
+          "rmse": 58.22,
+          "bias": -0.27,
+          "r2": 0.262,
+          "band_acc": 0.483
+        }
+      },
+      "25-48 h": {
+        "model": {
+          "n": 28935,
+          "mae": 22.8,
+          "rmse": 45.02,
+          "bias": -5.95,
+          "r2": 0.568,
+          "band_acc": 0.534
+        },
+        "cams": {
+          "n": 28935,
+          "mae": 37.74,
+          "rmse": 69.73,
+          "bias": -5.09,
+          "r2": -0.036,
+          "band_acc": 0.403
+        },
+        "persistence": {
+          "n": 28935,
+          "mae": 33.06,
+          "rmse": 63.06,
+          "bias": -0.67,
+          "r2": 0.153,
+          "band_acc": 0.432
+        }
+      },
+      "49-72 h": {
+        "model": {
+          "n": 18685,
+          "mae": 24.29,
+          "rmse": 47.25,
+          "bias": -5.96,
+          "r2": 0.531,
+          "band_acc": 0.519
+        },
+        "cams": {
+          "n": 18685,
+          "mae": 38.37,
+          "rmse": 70.55,
+          "bias": -4.43,
+          "r2": -0.046,
+          "band_acc": 0.399
+        },
+        "persistence": {
+          "n": 18685,
+          "mae": 36.22,
+          "rmse": 67.74,
+          "bias": -0.76,
+          "r2": 0.035,
+          "band_acc": 0.398
+        }
+      }
+    },
+    "by_city": {
+      "agra": {
+        "model": {
+          "n": 4257,
+          "mae": 14.32,
+          "rmse": 24.71,
+          "bias": 3.33,
+          "r2": 0.353,
+          "band_acc": 0.603
+        },
+        "cams": {
+          "n": 4257,
+          "mae": 62.51,
+          "rmse": 77.99,
+          "bias": 57.94,
+          "r2": -5.445,
+          "band_acc": 0.149
+        }
+      },
+      "ahmedabad": {
+        "model": {
+          "n": 4193,
+          "mae": 14.32,
+          "rmse": 27.23,
+          "bias": -5.56,
+          "r2": 0.331,
+          "band_acc": 0.653
+        },
+        "cams": {
+          "n": 4193,
+          "mae": 24.79,
+          "rmse": 40.61,
+          "bias": -19.72,
+          "r2": -0.488,
+          "band_acc": 0.429
+        }
+      },
+      "amritsar": {
+        "model": {
+          "n": 4024,
+          "mae": 17.08,
+          "rmse": 24.5,
+          "bias": 1.69,
+          "r2": -1.152,
+          "band_acc": 0.559
+        },
+        "cams": {
+          "n": 4024,
+          "mae": 49.5,
+          "rmse": 65.97,
+          "bias": 26.56,
+          "r2": -14.605,
+          "band_acc": 0.234
+        }
+      },
+      "bengaluru": {
+        "model": {
+          "n": 4108,
+          "mae": 11.78,
+          "rmse": 17.02,
+          "bias": -3.03,
+          "r2": 0.489,
+          "band_acc": 0.661
+        },
+        "cams": {
+          "n": 4108,
+          "mae": 15.4,
+          "rmse": 21.71,
+          "bias": -13.25,
+          "r2": 0.17,
+          "band_acc": 0.616
+        }
+      },
+      "bhopal": {
+        "model": {
+          "n": 4245,
+          "mae": 24.01,
+          "rmse": 60.4,
+          "bias": -16.76,
+          "r2": 0.126,
+          "band_acc": 0.552
+        },
+        "cams": {
+          "n": 4245,
+          "mae": 42.48,
+          "rmse": 74.06,
+          "bias": -42.07,
+          "r2": -0.314,
+          "band_acc": 0.265
+        }
+      },
+      "bhubaneswar": {
+        "model": {
+          "n": 4192,
+          "mae": 12.23,
+          "rmse": 27.3,
+          "bias": 0.7,
+          "r2": 0.383,
+          "band_acc": 0.705
+        },
+        "cams": {
+          "n": 4192,
+          "mae": 25.48,
+          "rmse": 39.33,
+          "bias": 18.33,
+          "r2": -0.28,
+          "band_acc": 0.444
+        }
+      },
+      "chandigarh": {
+        "model": {
+          "n": 4093,
+          "mae": 16.01,
+          "rmse": 34.68,
+          "bias": 3.29,
+          "r2": 0.146,
+          "band_acc": 0.552
+        },
+        "cams": {
+          "n": 4093,
+          "mae": 27.23,
+          "rmse": 42.19,
+          "bias": 20.86,
+          "r2": -0.264,
+          "band_acc": 0.362
+        }
+      },
+      "chennai": {
+        "model": {
+          "n": 4284,
+          "mae": 11.26,
+          "rmse": 17.07,
+          "bias": -5.66,
+          "r2": 0.687,
+          "band_acc": 0.694
+        },
+        "cams": {
+          "n": 4284,
+          "mae": 19.39,
+          "rmse": 26.11,
+          "bias": -18.8,
+          "r2": 0.268,
+          "band_acc": 0.543
+        }
+      },
+      "coimbatore": {
+        "model": {
+          "n": 1932,
+          "mae": 8.92,
+          "rmse": 12.22,
+          "bias": -2.81,
+          "r2": 0.456,
+          "band_acc": 0.732
+        },
+        "cams": {
+          "n": 1932,
+          "mae": 12.63,
+          "rmse": 16.94,
+          "bias": -10.42,
+          "r2": -0.046,
+          "band_acc": 0.614
+        }
+      },
+      "dehradun": {
+        "model": {
+          "n": 4109,
+          "mae": 16.19,
+          "rmse": 42.97,
+          "bias": -1.13,
+          "r2": 0.111,
+          "band_acc": 0.561
+        },
+        "cams": {
+          "n": 4109,
+          "mae": 18.01,
+          "rmse": 46.58,
+          "bias": -1.96,
+          "r2": -0.045,
+          "band_acc": 0.531
+        }
+      },
+      "delhi": {
+        "model": {
+          "n": 4245,
+          "mae": 42.59,
+          "rmse": 62.96,
+          "bias": -4.47,
+          "r2": 0.434,
+          "band_acc": 0.439
+        },
+        "cams": {
+          "n": 4245,
+          "mae": 57.65,
+          "rmse": 86.54,
+          "bias": -18.53,
+          "r2": -0.069,
+          "band_acc": 0.409
+        }
+      },
+      "ghaziabad": {
+        "model": {
+          "n": 4246,
+          "mae": 31.65,
+          "rmse": 51.78,
+          "bias": -11.5,
+          "r2": 0.456,
+          "band_acc": 0.459
+        },
+        "cams": {
+          "n": 4246,
+          "mae": 38.66,
+          "rmse": 60.77,
+          "bias": -4.88,
+          "r2": 0.25,
+          "band_acc": 0.449
+        }
+      },
+      "gurugram": {
+        "model": {
+          "n": 4257,
+          "mae": 39.27,
+          "rmse": 55.61,
+          "bias": -4.93,
+          "r2": 0.26,
+          "band_acc": 0.493
+        },
+        "cams": {
+          "n": 4257,
+          "mae": 50.71,
+          "rmse": 68.58,
+          "bias": -9.21,
+          "r2": -0.126,
+          "band_acc": 0.422
+        }
+      },
+      "guwahati": {
+        "model": {
+          "n": 4231,
+          "mae": 20.71,
+          "rmse": 32.97,
+          "bias": -7.08,
+          "r2": 0.327,
+          "band_acc": 0.498
+        },
+        "cams": {
+          "n": 4231,
+          "mae": 23.43,
+          "rmse": 37.02,
+          "bias": -11.1,
+          "r2": 0.152,
+          "band_acc": 0.489
+        }
+      },
+      "hyderabad": {
+        "model": {
+          "n": 4258,
+          "mae": 8.68,
+          "rmse": 17.31,
+          "bias": 2.41,
+          "r2": 0.054,
+          "band_acc": 0.738
+        },
+        "cams": {
+          "n": 4258,
+          "mae": 13.3,
+          "rmse": 21.87,
+          "bias": 0.4,
+          "r2": -0.508,
+          "band_acc": 0.647
+        }
+      },
+      "indore": {
+        "model": {
+          "n": 4233,
+          "mae": 21.05,
+          "rmse": 78.54,
+          "bias": -6.66,
+          "r2": 0.123,
+          "band_acc": 0.608
+        },
+        "cams": {
+          "n": 4233,
+          "mae": 24.64,
+          "rmse": 84.75,
+          "bias": -10.87,
+          "r2": -0.021,
+          "band_acc": 0.574
+        }
+      },
+      "jaipur": {
+        "model": {
+          "n": 4207,
+          "mae": 12.02,
+          "rmse": 17.82,
+          "bias": -2.01,
+          "r2": 0.525,
+          "band_acc": 0.653
+        },
+        "cams": {
+          "n": 4207,
+          "mae": 18.69,
+          "rmse": 26.78,
+          "bias": -11.11,
+          "r2": -0.072,
+          "band_acc": 0.485
+        }
+      },
+      "kanpur": {
+        "model": {
+          "n": 4246,
+          "mae": 18.48,
+          "rmse": 33.67,
+          "bias": -4.34,
+          "r2": 0.462,
+          "band_acc": 0.541
+        },
+        "cams": {
+          "n": 4246,
+          "mae": 44.54,
+          "rmse": 63.27,
+          "bias": 33.36,
+          "r2": -0.9,
+          "band_acc": 0.297
+        }
+      },
+      "kochi": {
+        "model": {
+          "n": 4039,
+          "mae": 10.38,
+          "rmse": 16.18,
+          "bias": -3.58,
+          "r2": 0.453,
+          "band_acc": 0.631
+        },
+        "cams": {
+          "n": 4039,
+          "mae": 17.94,
+          "rmse": 23.85,
+          "bias": -13.14,
+          "r2": -0.188,
+          "band_acc": 0.428
+        }
+      },
+      "kolkata": {
+        "model": {
+          "n": 4232,
+          "mae": 10.31,
+          "rmse": 15.93,
+          "bias": 1.36,
+          "r2": 0.659,
+          "band_acc": 0.725
+        },
+        "cams": {
+          "n": 4232,
+          "mae": 38.86,
+          "rmse": 54.93,
+          "bias": 35.79,
+          "r2": -3.057,
+          "band_acc": 0.382
+        }
+      },
+      "lucknow": {
+        "model": {
+          "n": 4245,
+          "mae": 20.32,
+          "rmse": 42.91,
+          "bias": -9.93,
+          "r2": 0.413,
+          "band_acc": 0.547
+        },
+        "cams": {
+          "n": 4245,
+          "mae": 36.99,
+          "rmse": 61.58,
+          "bias": 13.02,
+          "r2": -0.208,
+          "band_acc": 0.437
+        }
+      },
+      "ludhiana": {
+        "model": {
+          "n": 4196,
+          "mae": 23.77,
+          "rmse": 49.28,
+          "bias": -4.53,
+          "r2": 0.27,
+          "band_acc": 0.524
+        },
+        "cams": {
+          "n": 4196,
+          "mae": 42.24,
+          "rmse": 67.96,
+          "bias": 2.01,
+          "r2": -0.388,
+          "band_acc": 0.305
+        }
+      },
+      "mumbai": {
+        "model": {
+          "n": 4448,
+          "mae": 17.51,
+          "rmse": 33.85,
+          "bias": -4.26,
+          "r2": 0.104,
+          "band_acc": 0.55
+        },
+        "cams": {
+          "n": 4448,
+          "mae": 25.97,
+          "rmse": 42.36,
+          "bias": -4.16,
+          "r2": -0.403,
+          "band_acc": 0.393
+        }
+      },
+      "nagpur": {
+        "model": {
+          "n": 4245,
+          "mae": 21.94,
+          "rmse": 41.23,
+          "bias": -19.41,
+          "r2": 0.255,
+          "band_acc": 0.483
+        },
+        "cams": {
+          "n": 4245,
+          "mae": 43.54,
+          "rmse": 60.64,
+          "bias": -43.35,
+          "r2": -0.611,
+          "band_acc": 0.191
+        }
+      },
+      "navi_mumbai": {
+        "model": {
+          "n": 4229,
+          "mae": 13.82,
+          "rmse": 32.08,
+          "bias": -1.66,
+          "r2": 0.207,
+          "band_acc": 0.627
+        },
+        "cams": {
+          "n": 4229,
+          "mae": 22.02,
+          "rmse": 38.91,
+          "bias": 1.21,
+          "r2": -0.167,
+          "band_acc": 0.431
+        }
+      },
+      "noida": {
+        "model": {
+          "n": 4257,
+          "mae": 33.26,
+          "rmse": 47.25,
+          "bias": 5.83,
+          "r2": 0.409,
+          "band_acc": 0.467
+        },
+        "cams": {
+          "n": 4257,
+          "mae": 41.48,
+          "rmse": 57.1,
+          "bias": 15.83,
+          "r2": 0.137,
+          "band_acc": 0.45
+        }
+      },
+      "patna": {
+        "model": {
+          "n": 4231,
+          "mae": 26.07,
+          "rmse": 55.08,
+          "bias": -6.12,
+          "r2": 0.163,
+          "band_acc": 0.505
+        },
+        "cams": {
+          "n": 4231,
+          "mae": 51.21,
+          "rmse": 74.7,
+          "bias": 27.52,
+          "r2": -0.54,
+          "band_acc": 0.286
+        }
+      },
+      "pune": {
+        "model": {
+          "n": 4194,
+          "mae": 18.4,
+          "rmse": 46.78,
+          "bias": -8.43,
+          "r2": 0.048,
+          "band_acc": 0.572
+        },
+        "cams": {
+          "n": 4194,
+          "mae": 30.32,
+          "rmse": 56.14,
+          "bias": -27.15,
+          "r2": -0.371,
+          "band_acc": 0.337
+        }
+      },
+      "raipur": {
+        "model": {
+          "n": 4029,
+          "mae": 7.12,
+          "rmse": 10.0,
+          "bias": 1.56,
+          "r2": 0.297,
+          "band_acc": 0.744
+        },
+        "cams": {
+          "n": 4029,
+          "mae": 37.28,
+          "rmse": 44.52,
+          "bias": 37.02,
+          "r2": -12.942,
+          "band_acc": 0.264
+        }
+      },
+      "srinagar": {
+        "model": {
+          "n": 4390,
+          "mae": 52.67,
+          "rmse": 76.46,
+          "bias": -21.42,
+          "r2": 0.783,
+          "band_acc": 0.641
+        },
+        "cams": {
+          "n": 4390,
+          "mae": 182.63,
+          "rmse": 237.16,
+          "bias": -181.48,
+          "r2": -1.087,
+          "band_acc": 0.061
+        }
+      },
+      "surat": {
+        "model": {
+          "n": 4243,
+          "mae": 14.83,
+          "rmse": 36.82,
+          "bias": -4.19,
+          "r2": 0.17,
+          "band_acc": 0.605
+        },
+        "cams": {
+          "n": 4243,
+          "mae": 19.06,
+          "rmse": 41.89,
+          "bias": -2.28,
+          "r2": -0.075,
+          "band_acc": 0.524
+        }
+      },
+      "thiruvananthapuram": {
+        "model": {
+          "n": 3808,
+          "mae": 7.08,
+          "rmse": 9.42,
+          "bias": 4.68,
+          "r2": -3.68,
+          "band_acc": 0.518
+        },
+        "cams": {
+          "n": 3808,
+          "mae": 11.38,
+          "rmse": 13.46,
+          "bias": -3.83,
+          "r2": -8.559,
+          "band_acc": 0.555
+        }
+      },
+      "varanasi": {
+        "model": {
+          "n": 4245,
+          "mae": 19.06,
+          "rmse": 31.08,
+          "bias": -0.35,
+          "r2": 0.492,
+          "band_acc": 0.54
+        },
+        "cams": {
+          "n": 4245,
+          "mae": 35.88,
+          "rmse": 50.66,
+          "bias": 24.92,
+          "r2": -0.35,
+          "band_acc": 0.355
+        }
+      },
+      "visakhapatnam": {
+        "model": {
+          "n": 3576,
+          "mae": 15.25,
+          "rmse": 26.83,
+          "bias": 0.96,
+          "r2": 0.474,
+          "band_acc": 0.53
+        },
+        "cams": {
+          "n": 3576,
+          "mae": 12.93,
+          "rmse": 25.99,
+          "bias": -5.93,
+          "r2": 0.506,
+          "band_acc": 0.622
+        }
+      }
+    },
+    "without_station_data": {
+      "model": {
+        "n": 129455,
+        "mae": 27.21,
+        "rmse": 51.02,
+        "bias": -4.03,
+        "r2": 0.433,
+        "band_acc": 0.451
+      },
+      "cams": {
+        "n": 129455,
+        "mae": 37.31,
+        "rmse": 68.81,
+        "bias": -4.89,
+        "r2": -0.031,
+        "band_acc": 0.405
+      }
+    },
+    "interval_coverage_80": 0.777,
+    "interval_coverage_80_without_station_data": 0.795,
+    "skill_vs_cams": 0.475,
+    "skill_vs_persistence": 0.282
+  },
+  "residual_q": {
+    "1-6 h": {
+      "p10": -0.3422,
+      "p90": 0.2891,
+      "p10_ns": -0.6292,
+      "p90_ns": 0.5265
+    },
+    "7-24 h": {
+      "p10": -0.4316,
+      "p90": 0.3857,
+      "p10_ns": -0.63,
+      "p90_ns": 0.5189
+    },
+    "25-48 h": {
+      "p10": -0.4913,
+      "p90": 0.4241,
+      "p10_ns": -0.642,
+      "p90_ns": 0.5112
+    },
+    "49-72 h": {
+      "p10": -0.5184,
+      "p90": 0.4437,
+      "p10_ns": -0.6475,
+      "p90_ns": 0.5059
+    }
+  },
+  "importance": [
+    [
+      "obs_mean24",
+      0.2421
+    ],
+    [
+      "obs_now",
+      0.119
+    ],
+    [
+      "cams_pm25",
+      0.1118
+    ],
+    [
+      "doy_cos",
+      0.0957
+    ],
+    [
+      "cams_co",
+      0.0706
+    ],
+    [
+      "cams_mean24_ahead",
+      0.0493
+    ],
+    [
+      "bias_mean24",
+      0.0469
+    ],
+    [
+      "cams_pm10",
+      0.0352
+    ],
+    [
+      "obs_same_hour_yday",
+      0.0285
+    ],
+    [
+      "ratio_mean24",
+      0.0282
+    ],
+    [
+      "bias_now",
+      0.0263
+    ],
+    [
+      "rh",
+      0.0247
+    ],
+    [
+      "hour_cos",
+      0.0228
+    ],
+    [
+      "dew",
+      0.0188
+    ],
+    [
+      "rain_6h",
+      0.018
+    ]
+  ],
+  "gate": {
+    "passed": true,
+    "reason": "beats all baselines",
+    "enforced": true
+  },
+  "versions": {
+    "xgboost": "3.4.1",
+    "python": "3.12.16"
+  },
+  "limits": [
+    "Trained on archived CAMS and ERA5 values for the forecast hours; real forecasts are less accurate, so live errors are somewhat larger than the test score.",
+    "Station readings come from OpenAQ and can include gaps, faults and calibration differences.",
+    "One model is shared by all cities; cities without nearby stations rely on CAMS plus weather only."
+  ]
+}

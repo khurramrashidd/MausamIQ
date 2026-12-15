@@ -1,0 +1,12 @@
+[
+  {
+    "trained_at": "2026-12-15T12:07+00:00",
+    "mae_model": 19.58,
+    "mae_cams": 37.31,
+    "mae_persistence": 27.27,
+    "mae_cams_bias": 29.18,
+    "samples": 1682133,
+    "cities": 34,
+    "passed": true
+  }
+]
